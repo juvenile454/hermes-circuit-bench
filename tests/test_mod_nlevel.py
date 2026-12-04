@@ -66,14 +66,14 @@ MUX_ESP = [mk.assign("out", g) for g in (4, 5, 6, 7)] + [mk.assign("adc", 1)]
 
 
 # --- catalogue ---------------------------------------------------------------------------------------------------
-def test_entries_load_with_class_a_ti_sources():
+def test_entries_load_with_class_a1_ti_sources():
     cat = modules.catalog()
     for mid, category in IDS.items():
         m = cat.get(mid)
-        assert m["category"] == category and m["_wp"] == "nlevel" and m["_class"] == "A", mid
+        assert m["category"] == category and m["_wp"] == "nlevel" and m["_class"] == "A1", mid
         (sid,) = m["source_ids"]
         src = sources.get(sid)
-        assert src["url"] == f"https://www.ti.com/lit/ds/symlink/{mid}.pdf" and src["class"] == "A"
+        assert src["url"].endswith(f"id_/https://www.ti.com/lit/ds/symlink/{mid}.pdf") and src["class"] == "A1"
     assert cat.get("74lvc125a")["id"] == "sn74lvc125a" and cat.get("74hct595")["id"] == "sn74hct595"
     assert cat.get("74lvc8t245")["id"] == "sn74lvc8t245" and cat.get("74hct4067")["id"] == "cd74hct4067"
 

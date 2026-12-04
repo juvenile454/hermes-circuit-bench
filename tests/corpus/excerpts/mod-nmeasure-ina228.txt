@@ -1,8 +1,8 @@
 # source_id: mod-nmeasure-ina228-ds
 # document: Texas Instruments INA228 85-V, 20-Bit, Ultra-Precise Power/Energy/Charge Monitor With I2C Interface, SLYS021A (January 2021, revised May 2022)
-# url: https://www.ti.com/lit/ds/symlink/ina228.pdf
+# url: https://web.archive.org/web/20260623030405id_/https://www.ti.com/lit/ds/symlink/ina228.pdf
 # corpus: mod/nmeasure/ina228.pdf sha256 a138d39eeee04f8388426fed204c2f4012e75d36e95b60b0751ef003cd277447
-# retrieved: 2026-11-08
+# retrieved: 2026-12-04
 # extracted: pypdf 6.21.4, PdfReader(pdf).pages[N - 1].extract_text()
 @@ page 3
 1 A1 Digital input I2C address pin. Connect to GND, SCL, SDA, or VS.

@@ -1,8 +1,8 @@
 # source_id: mod-logic-cd74hc4067-ds
 # document: Texas Instruments CD74HCx4067 High-Speed CMOS Logic 16-Channel Analog Multiplexer and Demultiplexer, SCHS209D (November 1998, revised December 2024)
-# url: https://www.ti.com/lit/ds/symlink/cd74hc4067.pdf
+# url: https://web.archive.org/web/20260928212623id_/https://www.ti.com/lit/ds/symlink/cd74hc4067.pdf
 # corpus: mod/logic/cd74hc4067.pdf sha256 be0091cbec79831f5ced7d5d42016eadb88b8fad431a1d460a94b9f4f98a421d
-# retrieved: 2026-11-08
+# retrieved: 2026-12-04
 # extracted: pypdf 6.21.4, PdfReader(pdf).pages[N - 1].extract_text()
 @@ page 1
 CD74HCx4067 High-Speed CMOS Logic 16-Channel Analog Multiplexer and 

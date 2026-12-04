@@ -23,7 +23,7 @@ ROOT = Path(__file__).resolve().parent.parent
 POWER2 = ROOT / "circuit_bench" / "data" / "parts" / "power2.json"
 ESP = electrical.get("esp32s3")
 EXC = {e.source_id: e for e in ex.excerpts("mod-power-*.txt")}
-PARTS = {"ap2112k_33": "A", "ht7333": "A", "mcp1700": "A", "xc6206": "A1", "me6211": "A2", "lm2596": "A",
+PARTS = {"ap2112k_33": "A", "ht7333": "A", "mcp1700": "A", "xc6206": "A1", "me6211": "A2", "lm2596": "A1",
          "mp1584": "A1", "mcp73831": "A", "tp4056": "A"}
 REL = 1e-9
 

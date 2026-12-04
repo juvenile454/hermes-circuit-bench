@@ -2,18 +2,18 @@
 {
 "id": "mod-ndrive-tpl7407l-ds",
 "title": "Texas Instruments TPL7407L 40-V 7-Channel Low Side Driver, data sheet",
-"url": "https://www.ti.com/lit/ds/symlink/tpl7407l.pdf",
-"retrieved": "2026-11-08",
-"class": "A",
-"note": "Document SLRS066D (January 2014, revised March 2016); pages 1, 3, 4, 7, 8, 9, 12, 13; sha256 8d610edc083388a90d99b0cc07ab5c7be18ea51e49502d6fdf9f119df03bd1ec"
+"url": "https://web.archive.org/web/20260302215855id_/https://www.ti.com/lit/ds/symlink/tpl7407l.pdf",
+"retrieved": "2026-12-04",
+"class": "A1",
+"note": "Document SLRS066D (January 2014, revised March 2016); web.archive.org snapshot 2026-03-02 of the official ti.com file (ti.com re-stamps the PDF daily); pages 1, 3, 4, 7, 8, 9, 12, 13; sha256 8d610edc083388a90d99b0cc07ab5c7be18ea51e49502d6fdf9f119df03bd1ec"
 },
 {
 "id": "mod-ndrive-drv8871-ds",
 "title": "Texas Instruments DRV8871 3.6-A Brushed DC Motor Driver With Internal Current Sense (PWM Control), data sheet",
-"url": "https://www.ti.com/lit/ds/symlink/drv8871.pdf",
-"retrieved": "2026-11-08",
-"class": "A",
-"note": "Document SLVSCY9B (August 2015, revised July 2016); pages 1, 3, 4, 5, 8, 9, 10, 12, 14; sha256 09de551aa0c6d090fd14b000634cfd894d782a050eed13110fe2eb10f1b548bf"
+"url": "https://web.archive.org/web/20261001064532id_/https://www.ti.com/lit/ds/symlink/drv8871.pdf",
+"retrieved": "2026-12-04",
+"class": "A1",
+"note": "Document SLVSCY9B (August 2015, revised July 2016); web.archive.org snapshot 2026-10-01 of the official ti.com file (ti.com re-stamps the PDF daily); pages 1, 3, 4, 5, 8, 9, 10, 12, 14; sha256 09de551aa0c6d090fd14b000634cfd894d782a050eed13110fe2eb10f1b548bf"
 },
 {
 "id": "mod-ndrive-tmc2208-ds",

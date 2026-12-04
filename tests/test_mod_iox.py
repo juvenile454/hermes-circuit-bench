@@ -88,8 +88,9 @@ def test_catalog_has_all_iox_parts_without_problems(cat):
     for mid in PARTS:
         e = cat.get(mid)
         assert e["source_ids"] == [f"mod-iox-{mid}-ds"]
-        # pcf8574/pcf8574a: the ti.com file through web.archive.org (ti.com re-stamps its PDFs daily)
-        assert cat.source_class(e["source_ids"][0]) == ("A1" if mid in ("pcf8574", "pcf8574a") else "A")
+        # TI parts: the ti.com file through web.archive.org (ti.com re-stamps its PDFs daily)
+        assert cat.source_class(e["source_ids"][0]) == ("A1" if mid in ("pcf8574", "pcf8574a", "pcf8575",
+                                                                         "tca9548a") else "A")
 
 
 @pytest.mark.parametrize(("mid", "lo", "n", "pins_"), [

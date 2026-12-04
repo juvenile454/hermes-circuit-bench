@@ -1,8 +1,8 @@
 # source_id: mod-ncomm-thvd1450-ds
 # document: Texas Instruments THVD1410/THVD1450/THVD1451/THVD1452 data sheet SLLSEY3E (May 2018, revised May 2019)
-# url: https://www.ti.com/lit/ds/symlink/thvd1450.pdf
-# corpus: mod/ncomm/thvd1450.pdf sha256 58ecc4cc07dd1d3206c2e67ffa734ad21a6d3a9e3c8c307068e6385bd79ee897
-# retrieved: 2026-11-08
+# url: https://web.archive.org/web/20260628094900id_/https://www.ti.com/lit/ds/symlink/thvd1450.pdf
+# corpus: mod/ncomm/thvd1450.pdf sha256 1c4b6d649b71631e644f2a5e0d9ef8bc23168f1cdeb35c3931ec7f9a8208d540
+# retrieved: 2026-12-04
 # extracted: pypdf 6.21.4, PdfReader(pdf).pages[N - 1].extract_text()
 @@ page 1
 • Open, Short, and Idle Bus Failsafe

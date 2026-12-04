@@ -1,14 +1,14 @@
 {
  "files": [
   {
-   "url": "https://www.ti.com/lit/ds/symlink/ads1115.pdf",
+   "url": "https://web.archive.org/web/20261105100608id_/https://www.ti.com/lit/ds/symlink/ads1115.pdf",
    "path": "mod/adc/ads1115.pdf",
    "source_id": "mod-adc-ads1115-ds",
    "excerpt": "excerpts/mod-adc-ads1115.txt",
    "sha256": "eefff4d412ce2dcd7e659f47238edc9b2fa02e5971f2625af730502033701834"
   },
   {
-   "url": "https://www.ti.com/lit/ds/symlink/ads1015.pdf",
+   "url": "https://web.archive.org/web/20261107170042id_/https://www.ti.com/lit/ds/symlink/ads1015.pdf",
    "path": "mod/adc/ads1015.pdf",
    "source_id": "mod-adc-ads1015-ds",
    "excerpt": "excerpts/mod-adc-ads1015.txt",

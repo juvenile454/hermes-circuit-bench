@@ -48,7 +48,8 @@ def test_entries_load_without_problems():
     assert cat.problems == []
     for mid in ("ina219", "ina226", "ina260", "ina3221", "acs712"):
         m = cat.get(mid)
-        assert m["_wp"] == "powermon" and m["_class"] == "A"
+        # INA parts: the ti.com file through web.archive.org (ti.com re-stamps its PDFs daily)
+        assert m["_wp"] == "powermon" and m["_class"] == ("A" if mid == "acs712" else "A1")
     assert cat.get("ina219")["category"] == "power.monitor"
     assert cat.get("acs712")["category"] == "sensor.current"
 

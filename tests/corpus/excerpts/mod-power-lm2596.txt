@@ -1,8 +1,8 @@
 # source_id: mod-power-lm2596-ds
 # document: Texas Instruments LM2596 SIMPLE SWITCHER Power Converter 150-kHz 3-A Step-Down Voltage Regulator, SNVS124G (revised March 2023)
-# url: https://www.ti.com/lit/ds/symlink/lm2596.pdf
+# url: https://web.archive.org/web/20261108053734id_/https://www.ti.com/lit/ds/symlink/lm2596.pdf
 # corpus: mod/power/lm2596.pdf sha256 2eec90879908cf711b84d4f0c5d534c3cd12c576d25254b7019247435af4ab0f
-# retrieved: 2026-11-08
+# retrieved: 2026-12-04
 # extracted: pypdf 6.21.4, PdfReader(pdf).pages[N - 1].extract_text()
 @@ page 1
 3-A Step-Down Voltage Regulator

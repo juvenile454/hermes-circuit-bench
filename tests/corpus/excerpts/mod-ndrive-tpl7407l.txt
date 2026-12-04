@@ -1,8 +1,8 @@
 # source_id: mod-ndrive-tpl7407l-ds
 # document: Texas Instruments TPL7407L 40-V 7-Channel Low Side Driver data sheet, SLRS066D (revised March 2016)
-# url: https://www.ti.com/lit/ds/symlink/tpl7407l.pdf
+# url: https://web.archive.org/web/20260302215855id_/https://www.ti.com/lit/ds/symlink/tpl7407l.pdf
 # corpus: mod/ndrive/tpl7407l.pdf sha256 8d610edc083388a90d99b0cc07ab5c7be18ea51e49502d6fdf9f119df03bd1ec
-# retrieved: 2026-11-08
+# retrieved: 2026-12-04
 # extracted: pypdf 6.21.4, PdfReader(pdf).pages[N - 1].extract_text()
 @@ page 1
 1• 600-mA Rated Drain Current (Per Channel)

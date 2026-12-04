@@ -42,9 +42,9 @@
   {
     "id": "mod-nmotion-drv5055-ds",
     "title": "Texas Instruments DRV5055 Ratiometric Linear Hall Effect Sensor, Data Sheet SBAS640C",
-    "url": "https://www.ti.com/lit/ds/symlink/drv5055.pdf",
-    "retrieved": "2026-11-08",
-    "class": "A",
-    "note": "Document SBAS640C (January 2018, revised June 2026); ti.com; pages 1, 3, 4, 5, 6; sha256 d04305a4ae7a603f95286c957160945ad5c7156b3d4e2137d47d74f614dd3194"
+    "url": "https://web.archive.org/web/20260715081337id_/https://www.ti.com/lit/ds/symlink/drv5055.pdf",
+    "retrieved": "2026-12-04",
+    "class": "A1",
+    "note": "Document SBAS640C (January 2018, revised June 2026); web.archive.org snapshot 2026-07-15 of the official ti.com file (ti.com re-stamps the PDF daily); same document revision as the file pinned before, only TI's appended package addendum differs; ti.com; pages 1, 3, 4, 5, 6; sha256 37f6ea6142f0130b4921699a52762fcffe07315321b9f2fbb905eb9cd51dd23f"
   }
 ]

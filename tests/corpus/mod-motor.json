@@ -1,7 +1,7 @@
 {
  "files": [
   {
-   "url": "https://www.ti.com/lit/ds/symlink/uln2003a.pdf",
+   "url": "https://web.archive.org/web/20261113195623id_/https://www.ti.com/lit/ds/symlink/uln2003a.pdf",
    "path": "mod/motor/uln2003a.pdf",
    "source_id": "mod-motor-uln2003a-ds",
    "excerpt": "excerpts/mod-motor-uln2003a.txt",
@@ -15,14 +15,14 @@
    "sha256": "95f7684f3c9710adf9c998e279f4f5d3bd7a8c1012272136d704c905dd2f4c4e"
   },
   {
-   "url": "https://www.ti.com/lit/ds/symlink/uln2803c.pdf",
+   "url": "https://web.archive.org/web/20260605162017id_/https://www.ti.com/lit/ds/symlink/uln2803c.pdf",
    "path": "mod/motor/uln2803c.pdf",
    "source_id": "mod-motor-uln2803c-ds",
    "excerpt": "excerpts/mod-motor-uln2803c.txt",
    "sha256": "12d7302794e2a590d744efe718bb47781720e8ce1999c038772f9af961181f00"
   },
   {
-   "url": "https://www.ti.com/lit/ds/symlink/drv8833.pdf",
+   "url": "https://web.archive.org/web/20261105195345id_/https://www.ti.com/lit/ds/symlink/drv8833.pdf",
    "path": "mod/motor/drv8833.pdf",
    "source_id": "mod-motor-drv8833-ds",
    "excerpt": "excerpts/mod-motor-drv8833.txt",

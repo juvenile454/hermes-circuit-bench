@@ -53,7 +53,7 @@ def test_safety_family_hazards_are_present(mid):
 def test_source_classes():
     cat = modules.catalog()
     assert {m: cat.get(m)["_class"] for m in MOTOR_IDS} == {
-        "uln2003a": "A", "uln2803a": "A2", "uln2803c": "A", "drv8833": "A", "drv8825": "A1", "a4988": "A",
+        "uln2003a": "A1", "uln2803a": "A2", "uln2803c": "A1", "drv8833": "A1", "drv8825": "A1", "a4988": "A",
         "tmc2209": "A1", "tb6612fng": "A1", "l298n": "A1"}
 
 

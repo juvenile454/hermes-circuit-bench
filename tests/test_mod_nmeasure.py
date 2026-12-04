@@ -68,8 +68,8 @@ def mcp4728(ref="U5", vdd="3V3", address=None):
 # --- catalog and citations ------------------------------------------------------------------------------------------
 def test_all_five_parts_are_in_the_catalog_with_their_class():
     cat = modules.catalog()
-    want = {"mcp3208": ("A", "adc"), "mcp4728": ("A", "dac"), "ina228": ("A", "power.monitor"),
-            "max31856": ("A1", "sensor.temperature"), "ads1220": ("A", "adc")}
+    want = {"mcp3208": ("A", "adc"), "mcp4728": ("A", "dac"), "ina228": ("A1", "power.monitor"),
+            "max31856": ("A1", "sensor.temperature"), "ads1220": ("A1", "adc")}
     for mid, (cls, category) in want.items():
         m = cat.get(mid)
         assert m["_wp"] == "nmeasure" and m["_class"] == cls and m["category"] == category, mid

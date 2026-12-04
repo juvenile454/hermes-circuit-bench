@@ -2,10 +2,10 @@
   {
     "id": "mod-motor-uln2003a-ds",
     "title": "Texas Instruments ULN2002A, ULN2003A, ULN2003AI, ULQ2003A, ULN2004A, ULQ2004A High-Voltage, High-Current Darlington Transistor Arrays, data sheet",
-    "url": "https://www.ti.com/lit/ds/symlink/uln2003a.pdf",
-    "retrieved": "2026-11-08",
-    "class": "A",
-    "note": "Document SLRS027T (December 1976, revised March 2025); pages 3, 4, 5, 6, 14, 15, 19; sha256 ba83a908675b45c41e84fb06ea390efb10f4b7a358edfee656f87a968dd1d62f"
+    "url": "https://web.archive.org/web/20261113195623id_/https://www.ti.com/lit/ds/symlink/uln2003a.pdf",
+    "retrieved": "2026-12-04",
+    "class": "A1",
+    "note": "Document SLRS027T (December 1976, revised March 2025); web.archive.org snapshot 2026-11-13 of the official ti.com file (ti.com re-stamps the PDF daily); pages 3, 4, 5, 6, 14, 15, 19; sha256 ba83a908675b45c41e84fb06ea390efb10f4b7a358edfee656f87a968dd1d62f"
   },
   {
     "id": "mod-motor-uln2803a-ds",
@@ -18,18 +18,18 @@
   {
     "id": "mod-motor-uln2803c-ds",
     "title": "Texas Instruments ULN2803C Eight-Channel Darlington Transistor Array, data sheet",
-    "url": "https://www.ti.com/lit/ds/symlink/uln2803c.pdf",
-    "retrieved": "2026-11-08",
-    "class": "A",
-    "note": "Document SLRS076B (August 2022, revised September 2024); pages 3, 4, 5, 9; sha256 12d7302794e2a590d744efe718bb47781720e8ce1999c038772f9af961181f00"
+    "url": "https://web.archive.org/web/20260605162017id_/https://www.ti.com/lit/ds/symlink/uln2803c.pdf",
+    "retrieved": "2026-12-04",
+    "class": "A1",
+    "note": "Document SLRS076B (August 2022, revised September 2024); web.archive.org snapshot 2026-06-05 of the official ti.com file (ti.com re-stamps the PDF daily); pages 3, 4, 5, 9; sha256 12d7302794e2a590d744efe718bb47781720e8ce1999c038772f9af961181f00"
   },
   {
     "id": "mod-motor-drv8833-ds",
     "title": "Texas Instruments DRV8833 Dual H-Bridge Motor Driver, data sheet",
-    "url": "https://www.ti.com/lit/ds/symlink/drv8833.pdf",
-    "retrieved": "2026-11-08",
-    "class": "A",
-    "note": "Document SLVSAR1E (January 2011, revised July 2015); pages 1, 3, 4, 5, 6, 10, 14; sha256 3e400e333f08f1b93ec99a2d52a6af2a864e88462cc892282208548d9e9f0de4"
+    "url": "https://web.archive.org/web/20261105195345id_/https://www.ti.com/lit/ds/symlink/drv8833.pdf",
+    "retrieved": "2026-12-04",
+    "class": "A1",
+    "note": "Document SLVSAR1E (January 2011, revised July 2015); web.archive.org snapshot 2026-11-05 of the official ti.com file (ti.com re-stamps the PDF daily); pages 1, 3, 4, 5, 6, 10, 14; sha256 3e400e333f08f1b93ec99a2d52a6af2a864e88462cc892282208548d9e9f0de4"
   },
   {
     "id": "mod-motor-drv8825-ds",

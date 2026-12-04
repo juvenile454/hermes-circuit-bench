@@ -1,8 +1,8 @@
 # source_id: mod-nlevel-sn74lvc8t245-ds
 # document: TI SN74LVC8T245 8-Bit Dual-Supply Bus Transceiver With Configurable Voltage Translation and 3-State Outputs, data sheet SCES584D
-# url: https://www.ti.com/lit/ds/symlink/sn74lvc8t245.pdf
-# corpus: mod/nlevel/sn74lvc8t245.pdf sha256 a2493b65471e5c873e3f71afbe152ac4d0f9233045c5ec289bda602a4b453cf0
-# retrieved: 2026-11-08
+# url: https://web.archive.org/web/20260628211633id_/https://www.ti.com/lit/ds/symlink/sn74lvc8t245.pdf
+# corpus: mod/nlevel/sn74lvc8t245.pdf sha256 c14e874982491aadeb329649325a038a3d1e8a759d2035b08ddb13acc372ad1d
+# retrieved: 2026-12-04
 # extracted: pypdf 6.21.4, PdfReader(pdf).pages[N - 1].extract_text()
 @@ page 5
 A1 3 I/O Input/output A1. Referenced to VCCA.

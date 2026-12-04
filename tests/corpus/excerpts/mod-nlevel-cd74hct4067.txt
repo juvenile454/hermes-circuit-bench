@@ -1,8 +1,8 @@
 # source_id: mod-nlevel-cd74hct4067-ds
 # document: TI CD74HC4067, CD74HCT4067 High-Speed CMOS Logic 16-Channel Analog Multiplexer and Demultiplexer, data sheet SCHS209D
-# url: https://www.ti.com/lit/ds/symlink/cd74hct4067.pdf
+# url: https://web.archive.org/web/20261204194957id_/https://www.ti.com/lit/ds/symlink/cd74hct4067.pdf
 # corpus: mod/nlevel/cd74hct4067.pdf sha256 be0091cbec79831f5ced7d5d42016eadb88b8fad431a1d460a94b9f4f98a421d
-# retrieved: 2026-11-08
+# retrieved: 2026-12-04
 # extracted: pypdf 6.21.4, PdfReader(pdf).pages[N - 1].extract_text()
 @@ page 1
 – 4.5V to 5.5V operation

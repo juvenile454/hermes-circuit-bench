@@ -74,18 +74,18 @@ def test_catalog_has_the_seven_parts_without_problems():
     cat = modules.Catalog.from_dir()
     assert cat.problems == []
     rows = {r["id"]: r for r in cat.search(limit=500)["items"]}
-    want = {"sn74hc595": ("logic.shift_register", "A"), "sn74hc165": ("logic.shift_register", "A"),
-            "cd74hc4067": ("logic.mux", "A"), "cd74hc4051": ("logic.mux", "A"), "max98357a": ("audio.amp", "A1"),
-            "pcm5102a": ("audio.dac", "A"), "inmp441": ("audio.mic", "A1")}
+    want = {"sn74hc595": ("logic.shift_register", "A1"), "sn74hc165": ("logic.shift_register", "A1"),
+            "cd74hc4067": ("logic.mux", "A1"), "cd74hc4051": ("logic.mux", "A1"), "max98357a": ("audio.amp", "A1"),
+            "pcm5102a": ("audio.dac", "A1"), "inmp441": ("audio.mic", "A1")}
     assert {k: (rows[k]["category"], rows[k]["class"]) for k in want} == want
     assert all(LOGIC[k]["kind"] == "ic" for k in want)
     assert cat.get("74hc595")["id"] == "sn74hc595" and cat.get("pcm5102")["id"] == "pcm5102a"
 
 
-def test_sources_ti_direct_and_wayback_for_analog_and_tdk():
+def test_sources_wayback_for_ti_analog_and_tdk():
     for sid in ("mod-logic-sn74hc595-ds", "mod-logic-sn74hc165-ds", "mod-logic-cd74hc4067-ds",
                 "mod-logic-cd74hc4051-ds", "mod-logic-pcm5102a-ds"):
-        assert SOURCES[sid]["class"] == "A" and SOURCES[sid]["url"].startswith("https://www.ti.com/lit/ds/symlink/")
+        assert SOURCES[sid]["class"] == "A1" and "id_/https://www.ti.com/lit/ds/symlink/" in SOURCES[sid]["url"]
     assert "id_/https://www.analog.com/" in SOURCES["mod-logic-max98357a-ds"]["url"]
     assert "id_/https://invensense.tdk.com/" in SOURCES["mod-logic-inmp441-ds"]["url"]
     assert {SOURCES[s]["class"] for s in ("mod-logic-max98357a-ds", "mod-logic-inmp441-ds")} == {"A1"}

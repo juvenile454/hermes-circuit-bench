@@ -73,7 +73,7 @@ def _conflicts(report):
 def test_all_parts_are_in_the_catalog(cat):
     for mid in IDS:
         e = cat.get(mid)
-        assert e["_wp"] == "nenv" and e["_class"] == "A", mid
+        assert e["_wp"] == "nenv" and e["_class"] == ("A1" if mid == "tmp117" else "A"), mid  # TI: archive copy
         assert e["source_ids"] == [f"mod-nenv-{mid}-ds"], mid
     assert cat.resolve_id("SEN54") == "sen55" and cat.resolve_id("gy-bmp390") == "bmp390"
 

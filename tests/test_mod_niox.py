@@ -18,7 +18,7 @@ NIOX = json.loads((ROOT / "circuit_bench/data/modules/niox.json").read_text(enco
 PARTS = ("rv3028c7", "mcp7940n", "24lc256", "24aa32a", "tca9555", "pca9555", "pca9548a")
 SOURCE = {"rv3028c7": ("mod-niox-rv3028-am", "A1"), "mcp7940n": ("mod-niox-mcp7940n-ds", "A"),
           "24lc256": ("mod-niox-24lc256-ds", "A"), "24aa32a": ("mod-niox-24aa32a-ds", "A"),
-          "tca9555": ("mod-niox-tca9555-ds", "A"), "pca9555": ("mod-niox-pca9555-ds", "A"),
+          "tca9555": ("mod-niox-tca9555-ds", "A1"), "pca9555": ("mod-niox-pca9555-ds", "A"),
           "pca9548a": ("mod-niox-pca9548a-ds", "A")}
 BACKUP = "mod.niox.rtc_backup"
 RAILS = {"rails": {"1V0": 1.0, "1V8": 1.8, "6V": 6.0, "CELL": 3.0}}

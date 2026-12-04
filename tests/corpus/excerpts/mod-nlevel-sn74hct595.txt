@@ -1,8 +1,8 @@
 # source_id: mod-nlevel-sn74hct595-ds
 # document: TI SN74HCT595 8-Bit Shift Registers with 3-State Output Registers, data sheet SCLS880A
-# url: https://www.ti.com/lit/ds/symlink/sn74hct595.pdf
-# corpus: mod/nlevel/sn74hct595.pdf sha256 07a763edcc4ae0eea846ecb27c75e3ec84ea43af2613c6e5fe9af6bf52bb98a5
-# retrieved: 2026-11-08
+# url: https://web.archive.org/web/20250123162831id_/https://www.ti.com/lit/ds/symlink/sn74hct595.pdf
+# corpus: mod/nlevel/sn74hct595.pdf sha256 5d755dd973d0394866d3c34882518e9f758a69652c448a91955de6b34bfc2548
+# retrieved: 2026-12-04
 # extracted: pypdf 6.21.4, PdfReader(pdf).pages[N - 1].extract_text()
 @@ page 1
 – VIL(max) = 0.8 V, VIH(min) = 2 V

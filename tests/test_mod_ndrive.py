@@ -35,7 +35,7 @@ def test_catalog_has_every_part_without_problems():
     cat = modules.Catalog.from_dir()
     assert cat.problems == []
     got = {m: (cat.get(m)["_wp"], cat.get(m)["category"], cat.get(m)["_class"]) for m in IDS}
-    assert got == {"tpl7407l": ("ndrive", "driver.array", "A"), "drv8871": ("ndrive", "driver.motor", "A"),
+    assert got == {"tpl7407l": ("ndrive", "driver.array", "A1"), "drv8871": ("ndrive", "driver.motor", "A1"),
                    "tmc2208": ("ndrive", "driver.stepper", "A1"), "ss14": ("ndrive", "discrete.diode", "A"),
                    "bat54": ("ndrive", "discrete.diode", "A1")}
 

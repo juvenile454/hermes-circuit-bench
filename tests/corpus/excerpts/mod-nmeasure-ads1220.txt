@@ -1,8 +1,8 @@
 # source_id: mod-nmeasure-ads1220-ds
 # document: Texas Instruments ADS1220 4-Channel, 2kSPS, Low-Power, 24-Bit ADC With Integrated PGA and Reference, SBAS501D (May 2013, revised May 2026)
-# url: https://www.ti.com/lit/ds/symlink/ads1220.pdf
+# url: https://web.archive.org/web/20261011135239id_/https://www.ti.com/lit/ds/symlink/ads1220.pdf
 # corpus: mod/nmeasure/ads1220.pdf sha256 218e25810febc1d740287cebe0678d844817a5db9191cba59cb471647ace3ac4
-# retrieved: 2026-11-08
+# retrieved: 2026-12-04
 # extracted: pypdf 6.21.4, PdfReader(pdf).pages[N - 1].extract_text()
 @@ page 1
 • SPI-compatible interface (mode 1)

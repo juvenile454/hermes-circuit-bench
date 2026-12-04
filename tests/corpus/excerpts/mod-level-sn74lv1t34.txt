@@ -1,8 +1,8 @@
 # source_id: mod-level-sn74lv1t34-ds
 # document: TI SN74LV1T34 Single Power Supply Single Buffer GATE CMOS Logic Level Shifter, data sheet SCLS743E
-# url: https://www.ti.com/lit/ds/symlink/sn74lv1t34.pdf
-# corpus: mod/level/sn74lv1t34.pdf sha256 07c6cf783df4d2762f18760217310ef48174adc9984f791fde64bcd21f13d360
-# retrieved: 2026-11-08
+# url: https://web.archive.org/web/20260820150732id_/https://www.ti.com/lit/ds/symlink/sn74lv1t34.pdf
+# corpus: mod/level/sn74lv1t34.pdf sha256 512f47938da1eaf50eb0191790db592b2bef4f31dd5f986f1843ce6e92de7df8
+# retrieved: 2026-12-04
 # extracted: pypdf 6.21.4, PdfReader(pdf).pages[N - 1].extract_text()
 @@ page 4
 NC 1 — Not internally connected

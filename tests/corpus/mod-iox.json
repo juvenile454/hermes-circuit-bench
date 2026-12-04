@@ -29,7 +29,7 @@
    "sha256": "780f0437bba5e2a38c456aeddf7e568fa12ef7d56b18dee27d74357e5fe97665"
   },
   {
-   "url": "https://www.ti.com/lit/ds/symlink/pcf8575.pdf",
+   "url": "https://web.archive.org/web/20261031150127id_/https://www.ti.com/lit/ds/symlink/pcf8575.pdf",
    "path": "mod/iox/pcf8575-scps121.pdf",
    "source_id": "mod-iox-pcf8575-ds",
    "excerpt": "excerpts/mod-iox-pcf8575.txt",
@@ -43,7 +43,7 @@
    "sha256": "237d47f339cac4c3a0d56a5f0b4d3c93df71e3eb43f36ac57ea4ff38e6b2e585"
   },
   {
-   "url": "https://www.ti.com/lit/ds/symlink/tca9548a.pdf",
+   "url": "https://web.archive.org/web/20261001115941id_/https://www.ti.com/lit/ds/symlink/tca9548a.pdf",
    "path": "mod/iox/tca9548a-scps207.pdf",
    "source_id": "mod-iox-tca9548a-ds",
    "excerpt": "excerpts/mod-iox-tca9548a.txt",

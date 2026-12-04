@@ -54,7 +54,7 @@ def pcf(ref="U5", a2="GND", a1="GND", a0="GND", **conn):
 # --- catalog and citations ------------------------------------------------------------------------------------------
 def test_all_six_parts_are_in_the_catalog_with_their_class():
     cat = modules.catalog()
-    want = {"ads1115": "A", "ads1015": "A", "mcp3008": "A", "mcp4725": "A", "pcf8591": "A", "hx711": "A2"}
+    want = {"ads1115": "A1", "ads1015": "A1", "mcp3008": "A", "mcp4725": "A", "pcf8591": "A", "hx711": "A2"}
     for mid, cls in want.items():
         m = cat.get(mid)
         assert m["_wp"] == "adc" and m["_class"] == cls, mid
@@ -85,7 +85,7 @@ def test_lsb_table_matches_the_formula():
 
 def test_sources_resolve():
     for sid in EXCERPT_OF:
-        assert sources.get(sid)["class"] in ("A", "A2")
+        assert sources.get(sid)["class"] in ("A", "A1", "A2")
 
 
 # --- ADS1115 / ADS1015: address select with the bus nets, conflicts --------------------------------------------------

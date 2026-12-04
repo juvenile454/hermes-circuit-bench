@@ -72,7 +72,8 @@ A pinned vendor file can change after it was pinned: the vendor serves a newer r
 scripts, answers `404`, or re-stamps the file daily (`ti.com` does for files under `/lit/`: the bytes change from day to
 day). Then `scripts/fetch_corpus.py` reports a hash mismatch, or an HTTP `403` or `404`, and prints a hint pointing
 here. The monthly workflow `corpus-drift.yml` is configured to fetch every pinned file cold (no cache) and to fail in
-the same way; it blocks no push or pull request.
+the same way; it blocks no push or pull request. Pin a new TI datasheet as such a snapshot from the start:
+`tests/test_corpus_archive.py` fails on a manifest entry that points at `www.ti.com/lit/` directly.
 
 1. Find a [Wayback Machine](https://web.archive.org/) capture of **the same document revision** that the value and the
    excerpt rest on. Check the revision on the document itself (revision or date on the first page) and every quoted

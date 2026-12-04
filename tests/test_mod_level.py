@@ -43,8 +43,8 @@ def test_entries_load_as_level_shifters():
     for mid in LEVEL_IDS:
         m = cat.get(mid)
         assert m["category"] == "logic.level_shifter" and m["_wp"] == "level", mid
-        # sn74ahct125: the ti.com file through web.archive.org (ti.com re-stamps its PDFs daily)
-        assert m["_class"] == ("A1" if mid == "sn74ahct125" else "A"), mid
+        # TI parts: the ti.com file through web.archive.org (ti.com re-stamps its PDFs daily)
+        assert m["_class"] == ("A1" if mid in ("sn74ahct125", "sn74lv1t34", "txs0108e", "txb0104") else "A"), mid
     assert cat.get("74ahct125")["id"] == "sn74ahct125" and cat.get("txs0108")["id"] == "txs0108e"
 
 

@@ -1,7 +1,8 @@
 """Five corpus files that vendors stopped serving to scripts (or replaced by a newer revision) are pinned to
 web.archive.org ``id_`` snapshots. For these five the snapshot is byte-identical to the file pinned before, so
 their SHA-256 stays. (The DRV5032 datasheet and the two WT32-ETH01 wiki pages are archive snapshots, too, but of
-different bytes: they carry new hashes, which the tests of their own modules expect.)
+different bytes: they carry new hashes, which the tests of their own modules expect.) Every TI datasheet under
+ti.com/lit/ is pinned to a snapshot as well; the last two tests check those generically.
 
 Offline: reads the manifests, excerpt headers and source files only (the byte check against the files themselves is
 done by the corpus tests when the corpus is present).
@@ -61,6 +62,32 @@ def test_entry_points_at_the_snapshot_and_keeps_its_hash(manifest, excerpt, srcf
     assert src["url"] == url and src["retrieved"] == "2026-11-13"
     assert src.get("class", "A") == cls  # a snapshot of a copy or a preliminary file does not raise the class
     assert f"sha256 {sha}" in src["note"] and "web.archive.org snapshot" in src["note"]
+
+
+def _ti_entries() -> list[tuple[str, dict]]:
+    return [(m.stem, e) for m in sorted(CORPUS.glob("*.json"))
+            for e in json.loads(m.read_text(encoding="utf-8"))["files"] if "ti.com/lit/" in e["url"]]
+
+
+def test_no_ti_lit_file_is_pinned_at_ti_com_directly():
+    # ti.com re-generates the files under /lit/ (the appended package addendum changes), so a direct URL breaks the
+    # cold corpus fetch sooner or later (corpus-drift.yml, December 2026: five of them at once)
+    direct = [f"{m}: {e['url']}" for m, e in _ti_entries() if not e["url"].startswith("https://web.archive.org/")]
+    assert direct == []
+
+
+def test_ti_snapshots_agree_in_manifest_excerpt_and_source():
+    entries = _ti_entries()
+    assert len(entries) >= 37
+    sources = {s["id"]: s for f in SOURCES.glob("*.json") for s in json.loads(f.read_text(encoding="utf-8"))}
+    for manifest, e in entries:
+        assert re.fullmatch(r"https://web\.archive\.org/web/\d{14}id_/https://www\.ti\.com/lit/\S+", e["url"]), e["url"]
+        meta = _header(e["excerpt"].removeprefix("excerpts/").removesuffix(".txt"))
+        assert meta["url"] == e["url"] and meta["corpus"] == f"{e['path']} sha256 {e['sha256']}", manifest
+        src = sources[e["source_id"]]
+        assert src["url"] == e["url"] and src["retrieved"] == meta["retrieved"], e["source_id"]
+        assert src["class"] == "A1" and f"sha256 {e['sha256']}" in src["note"], e["source_id"]
+        assert "snapshot" in src["note"], e["source_id"]
 
 
 @pytest.mark.parametrize("manifest,excerpt,srcfile,sid,url,sha,cls", CASES, ids=IDS)

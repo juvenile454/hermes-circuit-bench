@@ -64,8 +64,8 @@ def bq(out="VSYS", bat="VBAT", vin="5V", **extra):
 def test_the_three_parts_are_in_the_catalog_with_class_a():
     cat = modules.catalog()
     assert [p for p in cat.problems if "npower" in p] == []
-    # tlv75533p and tps563201: the ti.com file through web.archive.org (A1; ti.com re-stamps its PDFs daily)
-    want = {"tlv75533p": "A1", "tps563201": "A1", "bq24074": "A"}
+    # all three: the ti.com file through web.archive.org (A1; ti.com re-stamps its PDFs daily)
+    want = {"tlv75533p": "A1", "tps563201": "A1", "bq24074": "A1"}
     for mid in PARTS:
         m = cat.get(mid)
         assert m["_wp"] == "npower" and m["_class"] == want[mid] and m["manufacturer"] == "Texas Instruments"

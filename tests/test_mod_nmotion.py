@@ -71,7 +71,7 @@ def drv(vcc="3V3"):
 def test_nmotion_entries_load_with_their_classes():
     cat = modules.catalog()
     assert cat.problems == []
-    want = {"icm20948": "A1", "bmi270": "A", "lsm6ds3trc": "A1", "vl6180x": "A1", "max30101": "A1", "drv5055": "A"}
+    want = {"icm20948": "A1", "bmi270": "A", "lsm6ds3trc": "A1", "vl6180x": "A1", "max30101": "A1", "drv5055": "A1"}
     for mid, cls in want.items():
         e = cat.get(mid)
         assert e["_wp"] == "nmotion" and e["_class"] == cls and e["kind"] == "ic", mid

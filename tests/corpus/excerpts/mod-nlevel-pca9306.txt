@@ -1,8 +1,8 @@
 # source_id: mod-nlevel-pca9306-ds
 # document: TI PCA9306 Dual Bidirectional I2C Bus and SMBus Voltage-Level Translator, data sheet SCPS113O
-# url: https://www.ti.com/lit/ds/symlink/pca9306.pdf
+# url: https://web.archive.org/web/20261005143256id_/https://www.ti.com/lit/ds/symlink/pca9306.pdf
 # corpus: mod/nlevel/pca9306.pdf sha256 1cd97c734729f2bfca26ccaa93521c04c373568e4ebe6d892267dba2571e21e6
-# retrieved: 2026-11-08
+# retrieved: 2026-12-04
 # extracted: pypdf 6.21.4, PdfReader(pdf).pages[N - 1].extract_text()
 @@ page 1
 • 5-V Tolerant I2C I/O ports to support mixed-mode 

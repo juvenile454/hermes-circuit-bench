@@ -1,8 +1,8 @@
 # source_id: mod-niox-tca9555-ds
 # document: TCA9555 Low-Voltage 16-Bit I2C and SMBus I/O Expander with Interrupt Output and Configuration Registers, SCPS200E
-# url: https://www.ti.com/lit/ds/symlink/tca9555.pdf
+# url: https://web.archive.org/web/20261116010033id_/https://www.ti.com/lit/ds/symlink/tca9555.pdf
 # corpus: mod/niox/tca9555.pdf sha256 9706a3ccbf0bc915387949ab82bc0020a1a5bfdd67d8f51c4605a8d4b16bb231
-# retrieved: 2026-11-08
+# retrieved: 2026-12-04
 # extracted: pypdf 6.21.4, PdfReader(pdf).pages[N - 1].extract_text()
 @@ page 3
 The TCA9555 is identical to the TCA9535, except for the inclusion of the internal I/O pull-up resistor, which pulls

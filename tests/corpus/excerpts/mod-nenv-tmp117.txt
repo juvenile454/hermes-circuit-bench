@@ -1,8 +1,8 @@
 # source_id: mod-nenv-tmp117-ds
 # document: TMP117 High-Accuracy, Low-Power, Digital Temperature Sensor With SMBus- and I2C-Compatible Interface, SNOSD82D (revised September 2022)
-# url: https://www.ti.com/lit/ds/symlink/tmp117.pdf
+# url: https://web.archive.org/web/20261102082001id_/https://www.ti.com/lit/ds/symlink/tmp117.pdf
 # corpus: mod/nenv/tmp117.pdf sha256 78212e91e478035a91165397a8de8a90bfc776759dc445243c033537f0c4b789
-# retrieved: 2026-11-08
+# retrieved: 2026-12-04
 # extracted: pypdf 6.21.4, PdfReader(pdf).pages[N - 1].extract_text()
 @@ page 4
 ADD0 4 C1 I Address select. Connect to GND, V+, SDA, or SCL.

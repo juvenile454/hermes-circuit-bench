@@ -15,7 +15,7 @@
    "sha256": "7e6515c45a02ffe4ad7506f3347cce7714cdd56659ff2fb22b858fc0472f381e"
   },
   {
-   "url": "https://www.ti.com/lit/ds/symlink/ina228.pdf",
+   "url": "https://web.archive.org/web/20260623030405id_/https://www.ti.com/lit/ds/symlink/ina228.pdf",
    "path": "mod/nmeasure/ina228.pdf",
    "source_id": "mod-nmeasure-ina228-ds",
    "excerpt": "excerpts/mod-nmeasure-ina228.txt",
@@ -29,7 +29,7 @@
    "sha256": "385702a94433d75e89ad4f04ab197fd73ab166a21fbd453fcedd9a9821acc662"
   },
   {
-   "url": "https://www.ti.com/lit/ds/symlink/ads1220.pdf",
+   "url": "https://web.archive.org/web/20261011135239id_/https://www.ti.com/lit/ds/symlink/ads1220.pdf",
    "path": "mod/nmeasure/ads1220.pdf",
    "source_id": "mod-nmeasure-ads1220-ds",
    "excerpt": "excerpts/mod-nmeasure-ads1220.txt",

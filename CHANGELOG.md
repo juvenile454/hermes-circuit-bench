@@ -3,6 +3,17 @@
 All notable changes to Circuit Bench. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/);
 versions follow [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Changed
+
+- **TI datasheets are cited from web.archive.org copies.** ti.com re-generates its datasheet PDFs (the appended
+  package addendum changes), so the 37 TI module sources that still pointed at `www.ti.com/lit/` now point at a
+  web.archive.org `id_` snapshot of the same document revision, and their source class changes from **A** to **A1**.
+  For 30 of them the snapshot is byte for byte the file pinned before; for 7 (SN74LV1T34, CD74HC4051, THVD1450,
+  SN74LVC8T245, SN74HCT595, CD74HCT4067, DRV5055) only the addendum differs, they carry a new SHA-256. No value,
+  rule or quoted line changes.
+
 ## [0.1.1] — 2026-11-14
 
 Safety and accuracy fixes to the agent half, two small additions to the calculators, and the source files of the

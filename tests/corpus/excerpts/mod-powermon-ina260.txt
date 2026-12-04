@@ -1,8 +1,8 @@
 # source_id: mod-powermon-ina260-ds
 # document: Texas Instruments INA260 Precision Digital Current and Power Monitor With Low-Drift, Precision Integrated Shunt, SBOS656C (July 2016, revised December 2016)
-# url: https://www.ti.com/lit/ds/symlink/ina260.pdf
+# url: https://web.archive.org/web/20261001122110id_/https://www.ti.com/lit/ds/symlink/ina260.pdf
 # corpus: mod/powermon/ina260.pdf sha256 5160ed4af198b093e541beb3fe5f1048f00233fa23cd4f4822391acad9f94dcf
-# retrieved: 2026-11-08
+# retrieved: 2026-12-04
 # extracted: pypdf 6.21.4, PdfReader(pdf).pages[N - 1].extract_text()
 @@ page 5
 Analog input current Continuous Conduction ±15 A

@@ -1,8 +1,8 @@
 # source_id: mod-motor-drv8833-ds
 # document: Texas Instruments DRV8833 Dual H-Bridge Motor Driver data sheet, SLVSAR1E (revised July 2015)
-# url: https://www.ti.com/lit/ds/symlink/drv8833.pdf
+# url: https://web.archive.org/web/20261105195345id_/https://www.ti.com/lit/ds/symlink/drv8833.pdf
 # corpus: mod/motor/drv8833.pdf sha256 3e400e333f08f1b93ec99a2d52a6af2a864e88462cc892282208548d9e9f0de4
-# retrieved: 2026-11-08
+# retrieved: 2026-12-04
 # extracted: pypdf 6.21.4, PdfReader(pdf).pages[N - 1].extract_text()
 @@ page 1
 • Output Current (at VM = 5 V, 25°C) The output driver block of each H-bridge consists of– 1.5-A RMS, 2-A Peak per H-Bridge in PWP N-channel power MOSFETs configured as an H-and RTY Package Options bridge to drive the motor windings. Each H-bridge
